@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apexify Technologies — Digital Solutions</title>
+  <meta name="description"
+    content="Apexify Technologies builds high‑quality web, mobile, AI and cloud solutions. From MVP to enterprise—consider it done." />
+  <meta name="theme-color" content="#6D28D9" />
+   
+  <!-- Performance optimizations -->
+  <link rel="dns-prefetch" href="//fonts.googleapis.com">
+  <link rel="dns-prefetch" href="//fonts.gstatic.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Optimized font loading with display=swap for better performance -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;800&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'" />
+
+  <!-- Favicon with data URI for instant loading -->
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop stop-color='%236D28D9'/%3E%3Cstop offset='1' stop-color='%232563EB'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='url(%23g)'/%3E%3Cpath d='M19 41l7-18 7 18m-3-8h-8' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Critical CSS inlined for above-the-fold content -->
+
+
+  <!-- Load CSS asynchronously for better performance -->
+  <link rel="preload" href="style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="style.css"></noscript>
+
+  <!-- Load JavaScript with preload for better performance -->
+  <link rel="preload" href="app.js" as="script">
+  <script defer src="app.js"></script>
+
+  <!-- Open Graph meta tags -->
+  <meta property="og:title" content="Apexify Technologies — Digital Solutions" />
+  <meta property="og:description"
+    content="We craft web, mobile, AI and cloud solutions that are fast, secure, and beautiful." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=60" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Apexify Technologies",
+    "url": "https://apexifytechnologies.com",
+    "logo": "https://apexifytechnologies.com/logo.png",
+    "sameAs": []
+  }
+  </script>
+
+</head>
+
+<body>
+  <!-- Modern Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-content">
+      <div class="loading-logo">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Apexify</div>
+      </div>
+      <div class="loading-bar">
+        <div class="loading-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#home" class="brand" aria-label="Apexify Technologies Home">
+        <div class="logo" aria-hidden="true"></div>
+        <div class="brand-logo">
+          <img src="./data/images/images-removebg-preview.png"
+               alt="Apexify Technologies Logo"
+               width="160"
+               height="40"
+               loading="eager"
+               decoding="async" />
+        </div>
+      </a>
+
+      <nav class="menu" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="cta">Get a quote</a>
+      </nav>
+
+      <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+      </button>
+
+      <button class="burger" aria-label="Open menu" aria-expanded="false"
+        aria-controls="mobileMenu"><span></span></button>
+    </div>
+    <nav class="container mobile-menu" id="mobileMenu" aria-label="Mobile"></nav>
+  </header>
+
+  <main id="home">
+    <section class="hero container reveal">
+      <div class="hero-bg"></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Future‑ready products</div>
+          <h1>Design, build, and scale with Apexify</h1>
+          <p class="lead">We craft web, mobile, AI and cloud solutions that are fast, secure, and beautiful. From MVP to
+            enterprise—consider it done.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn primary">Start a project</a>
+            <a href="#portfolio" class="btn">View portfolio</a>
+          </div>
+
+          <div class="kpis">
+            <div class="kpi">
+              <div class="num" data-count="120">0</div>
+              <div class="label">Projects shipped</div>
+            </div>
+            <div class="kpi">
+              <div class="num" data-count="98">0</div>
+              <div class="label">CSAT score</div>
+            </div>
+            <div class="kpi">
+              <div class="num" data-count="10">0</div>
+              <div class="label">Years experience</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="mock">
+            <div class="topbar">
+              <div class="dot"></div>
+            </div>
+            <div class="screen">
+              <pre class="code">
+<span class="cmt">// serverless/api.ts</span>
+<span class="kw">export</span> <span class="kw">async function</span> handler(req) {
+  <span class="kw">return</span> { status: <span class="num">200</span>, data: <span class="str">'Apexify API ✅'</span> };
+}
+              </pre>
+              <div class="card-skel"><img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNaDWYCKam-Ict2okUWZkRfpR9i0VF0HRAnQ&s"
+                  alt=""></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trusted-section reveal">
+        <div class="trusted-header">
+          <h3 class="trusted-title">Trusted by Industry Leaders</h3>
+          <p class="trusted-subtitle">Join 500+ companies worldwide building the future with Apexify</p>
+        </div>
+
+        <div class="trusted-stats">
+          <div class="stat-item">
+            <div class="stat-number" data-count="500">0</div>
+            <div class="stat-label">Companies</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="50">0</div>
+            <div class="stat-label">Countries</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="2">0</div>
+            <div class="stat-label">M+ Users</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-count="99">0</div>
+            <div class="stat-label">Uptime %</div>
+          </div>
+        </div>
+
+        <div class="trusted-companies">
+          <div class="company-grid">
+            <div class="company-item" data-tooltip="Fortune 500 Technology Leader">
+              <div class="company-logo">🏢</div>
+              <div class="company-name">Acme Corp</div>
+              <div class="company-badge">Enterprise</div>
+            </div>
+            <div class="company-item" data-tooltip="Leading Fintech Innovation">
+              <div class="company-logo">💳</div>
+              <div class="company-name">NovaPay</div>
+              <div class="company-badge">Fintech</div>
+            </div>
+            <div class="company-item" data-tooltip="Healthcare Technology Pioneer">
+              <div class="company-logo">🏥</div>
+              <div class="company-name">HealthIQ</div>
+              <div class="company-badge">HealthTech</div>
+            </div>
+            <div class="company-item" data-tooltip="Cloud Computing Solutions">
+              <div class="company-logo">☁️</div>
+              <div class="company-name">SkyCloud</div>
+              <div class="company-badge">Cloud</div>
+            </div>
+            <div class="company-item" data-tooltip="Retail Technology Platform">
+              <div class="company-logo">🛒</div>
+              <div class="company-name">RetailOS</div>
+              <div class="company-badge">Retail</div>
+            </div>
+            <div class="company-item" data-tooltip="Big Data Analytics Leader">
+              <div class="company-logo">📊</div>
+              <div class="company-name">DataForge</div>
+              <div class="company-badge">Analytics</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trusted-testimonials">
+          <div class="testimonial-slider">
+            <div class="testimonial-item active">
+              <div class="testimonial-quote">
+                "Apexify transformed our development workflow. Their expertise in modern technologies helped us scale
+                from startup to enterprise in just 18 months."
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar">👨‍💼</div>
+                <div class="author-info">
+                  <div class="author-name">Sarah Chen</div>
+                  <div class="author-title">CTO, TechCorp</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-item">
+              <div class="testimonial-quote">
+                "The team's deep understanding of cloud architecture and DevOps best practices saved us countless hours
+                and reduced our infrastructure costs by 40%."
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar">👩‍💻</div>
+                <div class="author-info">
+                  <div class="author-name">Marcus Rodriguez</div>
+                  <div class="author-title">VP Engineering, CloudScale</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-item">
+              <div class="testimonial-quote">
+                "Outstanding mobile development expertise. Our app's user engagement increased by 300% after working
+                with Apexify's team."
+              </div>
+              <div class="testimonial-author">
+                <div class="author-avatar">👨‍🎨</div>
+                <div class="author-info">
+                  <div class="author-name">Emily Watson</div>
+                  <div class="author-title">Product Director, AppFlow</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-nav">
+            <button class="testimonial-btn prev" aria-label="Previous testimonial">‹</button>
+            <div class="testimonial-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <button class="testimonial-btn next" aria-label="Next testimonial">›</button>
+          </div>
+        </div>
+
+        <div class="trusted-cta">
+          <div class="cta-content">
+            <h4>Ready to Join Industry Leaders?</h4>
+            <p>Start your digital transformation journey with Apexify today.</p>
+          </div>
+          <div class="cta-buttons">
+            <a href="#contact" class="cta-btn primary">
+              <span class="btn-icon">🚀</span>
+              Start Your Project
+            </a>
+            <a href="#portfolio" class="cta-btn secondary">
+              <span class="btn-icon">📂</span>
+              View Case Studies
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container">
+      <h2 class="section-title reveal">What we do</h2>
+      <p class="section-lead reveal">From concept to launch—our team delivers end‑to‑end product development.</p>
+      <div class="services">
+        <div class="service reveal">
+          <div class="icon">💻</div>
+          <h3>Web Engineering</h3>
+          <p>Modern websites and web apps with performance, accessibility, and SEO baked in.</p>
+          <ul class="bullets">
+            <li>React, Next.js, Remix</li>
+            <li>Performance audits (Core Web Vitals)</li>
+          </ul>
+        </div>
+        <div class="service reveal">
+          <div class="icon">📱</div>
+          <h3>Mobile Apps</h3>
+          <p>Native and cross‑platform iOS/Android apps your users will love using.</p>
+          <ul class="bullets">
+            <li>Swift/Kotlin, React Native, Flutter</li>
+            <li>App Store / Play Store readiness</li>
+          </ul>
+        </div>
+        <div class="service reveal">
+          <div class="icon">🤖</div>
+          <h3>AI & Automation</h3>
+          <p>Integrate AI to streamline workflows: chatbots, copilots, and predictive insights.</p>
+          <ul class="bullets">
+            <li>LLMs, vector search, RAG</li>
+            <li>ETL, analytics, MLOps</li>
+          </ul>
+        </div>
+        <div class="service reveal">
+          <div class="icon">☁️</div>
+          <h3>Cloud & DevOps</h3>
+          <p>Secure infrastructure, CI/CD, and scalable architectures on AWS, Azure, GCP.</p>
+          <ul class="bullets">
+            <li>IaC (Terraform), Kubernetes</li>
+            <li>Observability & SRE</li>
+          </ul>
+        </div>
+        <div class="service reveal">
+          <div class="icon">🛡️</div>
+          <h3>Security by Design</h3>
+          <p>Privacy‑first development with best practices across the stack.</p>
+        </div>
+        <div class="service reveal">
+          <div class="icon">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Design systems, prototypes, and beautiful interfaces that convert.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="container">
+      <h2 class="section-title reveal">How we work</h2>
+      <div class="timeline">
+        <div class="step reveal">
+          <div class="badge">1</div>
+          <div>
+            <h3>Discovery & Scope</h3>
+            <p>We align on goals, roadmap, and success metrics with a clear plan.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="badge">2</div>
+          <div>
+            <h3>Design & Architecture</h3>
+            <p>Systems and UX designed for scalability, security, and delight.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="badge">3</div>
+          <div>
+            <h3>Build & Iterate</h3>
+            <p>Sprint‑based development with demos, feedback, and rapid iteration.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="badge">4</div>
+          <div>
+            <h3>Launch & Scale</h3>
+            <p>CI/CD, monitoring, and growth support post launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="container">
+      <h2 class="section-title reveal">Featured work</h2>
+      <p class="section-lead reveal">Filter by category and click to open the lightbox. Use next/prev arrows or your
+        keyboard.</p>
+
+      <div class="filters" role="tablist" aria-label="Portfolio filters">
+        <button class="active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button data-filter="web" role="tab">Web</button>
+        <button data-filter="mobile" role="tab">Mobile</button>
+        <button data-filter="ai" role="tab">AI</button>
+        <button data-filter="cloud" role="tab">Cloud</button>
+        <button data-filter="uiux" role="tab">UI/UX</button>
+      </div>
+
+      <div class="grid" id="portfolioGrid">
+        <figure class="portfolio-item reveal" data-category="web uiux" data-index="0">
+          <img loading="lazy"
+            src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=1200&q=60"
+            alt="Team collaborating on web dashboard" />
+          <figcaption class="overlay">
+            <span class="tag">Web</span>
+            <div>Analytics Dashboard</div>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal" data-category="mobile uiux" data-index="1">
+          <img loading="lazy"
+            src="https://images.unsplash.com/photo-1510552776732-03e61cf4b144?auto=format&fit=crop&w=1200&q=60"
+            alt="Mobile app UI screens" />
+          <figcaption class="overlay">
+            <span class="tag">Mobile</span>
+            <div>Fintech App</div>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal" data-category="ai web" data-index="2">
+          <img loading="lazy"
+            src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=60"
+            alt="AI neural network visualization" />
+          <figcaption class="overlay">
+            <span class="tag">AI</span>
+            <div>ML Recommendations</div>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal" data-category="cloud web" data-index="3">
+          <img loading="lazy"
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=60"
+            alt="Cloud computing servers and code" />
+          <figcaption class="overlay">
+            <span class="tag">Cloud</span>
+            <div>Serverless API</div>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal" data-category="uiux web" data-index="4">
+          <img loading="lazy"
+            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=60"
+            alt="UI design sketches and prototypes" />
+          <figcaption class="overlay">
+            <span class="tag">UI/UX</span>
+            <div>Design System</div>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal" data-category="mobile ai" data-index="5">
+          <img loading="lazy"
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=60"
+            alt="Robot using smartphone" />
+          <figcaption class="overlay">
+            <span class="tag">AI</span>
+            <div>On-device Model</div>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal" data-category="web cloud" data-index="6">
+          <img loading="lazy"
+            src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1200&q=60"
+            alt="Laptop code editor with cloud icon" />
+          <figcaption class="overlay">
+            <span class="tag">Web</span>
+            <div>E‑commerce Platform</div>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal" data-category="mobile uiux" data-index="7">
+          <img loading="lazy"
+            src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1200&q=60"
+            alt="Hand holding smartphone app" />
+          <figcaption class="overlay">
+            <span class="tag">Mobile</span>
+            <div>Social App</div>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal" data-category="cloud ai" data-index="8">
+          <img loading="lazy"
+            src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=1200&q=60"
+            alt="Edge devices and AI chips" />
+          <figcaption class="overlay">
+            <span class="tag">Cloud</span>
+            <div>IoT Pipeline</div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <div class="about">
+        <div>
+          <h2 class="section-title reveal">About us</h2>
+          <p class="section-lead reveal">Apexify is a multidisciplinary team shipping delightful, production‑grade
+            software—on time, every time.</p>
+          <ul class="reveal">
+            <li>10+ years building for startups and enterprises</li>
+            <li>Battle‑tested stack: React, Next.js, Node.js, Python, Go</li>
+            <li>DevOps best practices: IaC, CI/CD, observability</li>
+            <li>Privacy and security first</li>
+          </ul>
+          <div class="hero-actions reveal" style="margin-top: 18px;">
+            <a href="#contact" class="btn primary">Work with us</a>
+            <a href="#portfolio" class="btn">See more work</a>
+          </div>
+        </div>
+        <div class="illus reveal">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80"
+               srcset="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=400&q=80 400w,
+                       https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80 800w,
+                       https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80 1200w"
+               sizes="(max-width: 768px) 100vw, 50vw"
+               alt="Developers collaborating in modern office"
+               loading="lazy"
+               decoding="async"
+               width="600"
+               height="400" />
+        </div>
+      </div>
+    </section>
+
+    <section class="container testimonials" aria-label="Client testimonials">
+      <h2 class="section-title reveal">What clients say</h2>
+      <div class="slider reveal" role="region" aria-roledescription="carousel" aria-label="Testimonials">
+        <div class="slides" id="testimonialSlides">
+          <article class="slide">
+            <p>“Apexify helped us go from idea to launch in 10 weeks. Rock‑solid execution.”</p>
+            <div class="author">— Product Lead, Fintech</div>
+          </article>
+          <article class="slide">
+            <p>“Their DevOps and observability setup saved us countless hours post‑launch.”</p>
+            <div class="author">— CTO, SaaS</div>
+          </article>
+          <article class="slide">
+            <p>“Best AI integration partner we’ve worked with. Clear, pragmatic, secure.”</p>
+            <div class="author">— VP Engineering, HealthTech</div>
+          </article>
+        </div>
+        <div class="slider-controls">
+          <button class="btn icon" id="prevTest" aria-label="Previous">◀</button>
+          <button class="btn icon" id="nextTest" aria-label="Next">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="container tech-section">
+      <h2 class="section-title reveal">Our Tech Stack</h2>
+      <p class="section-lead reveal">We use cutting-edge technologies to build scalable, secure, and performant
+        solutions</p>
+
+      <div class="tech-filters reveal">
+        <button class="tech-filter active" data-filter="all">
+          <span class="filter-icon">🔧</span>
+          All
+        </button>
+        <button class="tech-filter" data-filter="frontend">
+          <span class="filter-icon">💻</span>
+          Frontend
+        </button>
+        <button class="tech-filter" data-filter="backend">
+          <span class="filter-icon">⚙️</span>
+          Backend
+        </button>
+        <button class="tech-filter" data-filter="devops">
+          <span class="filter-icon">🚀</span>
+          DevOps
+        </button>
+      </div>
+
+      <div class="tech-categories">
+        <div class="tech-category reveal frontend">
+          <h3 class="tech-category-title">Frontend</h3>
+          <div class="tech-grid frontend">
+            <div class="tech-item" data-tooltip="React - Component-based UI library">
+              <div class="tech-icon">⚛️</div>
+              <span class="tech-name">React</span>
+            </div>
+            <div class="tech-item" data-tooltip="Next.js - Full-stack React framework">
+              <div class="tech-icon">▲</div>
+              <span class="tech-name">Next.js</span>
+            </div>
+            <div class="tech-item" data-tooltip="TypeScript - Typed JavaScript">
+              <div class="tech-icon">📘</div>
+              <span class="tech-name">TypeScript</span>
+            </div>
+            <div class="tech-item" data-tooltip="Tailwind CSS - Utility-first CSS">
+              <div class="tech-icon">🎨</div>
+              <span class="tech-name">Tailwind</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-category reveal backend">
+          <h3 class="tech-category-title">Backend</h3>
+          <div class="tech-grid backend">
+            <div class="tech-item" data-tooltip="Node.js - JavaScript runtime">
+              <div class="tech-icon">🟢</div>
+              <span class="tech-name">Node.js</span>
+            </div>
+            <div class="tech-item" data-tooltip="Python - Versatile programming language">
+              <div class="tech-icon">🐍</div>
+              <span class="tech-name">Python</span>
+            </div>
+            <div class="tech-item" data-tooltip="Go - Efficient systems language">
+              <div class="tech-icon">🐹</div>
+              <span class="tech-name">Go</span>
+            </div>
+            <div class="tech-item" data-tooltip="PostgreSQL - Advanced relational database">
+              <div class="tech-icon">🐘</div>
+              <span class="tech-name">PostgreSQL</span>
+            </div>
+            <div class="tech-item" data-tooltip="Redis - High-performance data structure store">
+              <div class="tech-icon">🔴</div>
+              <span class="tech-name">Redis</span>
+            </div>
+            <div class="tech-item" data-tooltip="MongoDB - NoSQL document database">
+              <div class="tech-icon">🍃</div>
+              <span class="tech-name">MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-category reveal devops">
+          <h3 class="tech-category-title">DevOps & Cloud</h3>
+          <div class="tech-grid devops">
+            <div class="tech-item" data-tooltip="Docker - Container platform">
+              <div class="tech-icon">🐳</div>
+              <span class="tech-name">Docker</span>
+            </div>
+            <div class="tech-item" data-tooltip="Kubernetes - Container orchestration">
+              <div class="tech-icon">☸️</div>
+              <span class="tech-name">K8s</span>
+            </div>
+            <div class="tech-item" data-tooltip="AWS - Cloud computing platform">
+              <div class="tech-icon">☁️</div>
+              <span class="tech-name">AWS</span>
+            </div>
+            <div class="tech-item" data-tooltip="Azure - Microsoft cloud platform">
+              <div class="tech-icon">🔷</div>
+              <span class="tech-name">Azure</span>
+            </div>
+            <div class="tech-item" data-tooltip="Google Cloud Platform">
+              <div class="tech-icon">🌐</div>
+              <span class="tech-name">GCP</span>
+            </div>
+            <div class="tech-item" data-tooltip="GitHub Actions - CI/CD platform">
+              <div class="tech-icon">⚙️</div>
+              <span class="tech-name">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tech-cta reveal">
+        <p>Ready to build with modern technologies?</p>
+        <a href="#contact" class="tech-btn primary">Start Your Project</a>
+        <a href="#portfolio" class="tech-btn secondary">View Our Work</a>
+      </div>
+    </section>
+
+    <section id="faq" class="container">
+      <h2 class="section-title reveal">FAQs</h2>
+      <div class="faq">
+        <details class="reveal">
+          <summary>How soon can you start?</summary>
+          <p>Usually within 1–2 weeks. For urgent timelines, we can ramp faster.</p>
+        </details>
+        <details class="reveal">
+          <summary>Do you work under NDA?</summary>
+          <p>Yes. We’re comfortable with NDAs and handle your data securely.</p>
+        </details>
+        <details class="reveal">
+          <summary>What are your engagement models?</summary>
+          <p>Fixed‑scope, monthly retainers, or dedicated pods—whatever fits your goals.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <h2 class="section-title reveal">Let's build something great</h2>
+      <p class="section-lead reveal">Tell us about your project and we'll get back in 24 hours.</p>
+      <div class="contact">
+        <form class="reveal"
+          onsubmit="event.preventDefault(); alert('Thanks! We will reach out shortly.'); this.reset();"
+          aria-label="Contact form">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Jane Doe" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="jane@company.com" required />
+          </div>
+          <div>
+            <label for="budget">Budget</label>
+            <input id="budget" type="text" placeholder="$10k - $50k" />
+          </div>
+          <div>
+            <label for="message">Project details</label>
+            <textarea id="message" placeholder="What are you building? Goals, timeline, features..."></textarea>
+          </div>
+          <button class="btn primary submit">Send message</button>
+        </form>
+
+        <div class="reveal">
+          <div class="service">
+            <div class="icon">📍</div>
+            <h3>HQ</h3>
+            <p>Remote-first, operating globally.</p>
+          </div>
+          <div class="service" style="margin-top: 12px;">
+            <div class="icon">⏱️</div>
+            <h3>Response time</h3>
+            <p>We usually reply within one business day.</p>
+          </div>
+          <div class="service" style="margin-top: 12px;">
+            <div class="icon">🛡️</div>
+            <h3>NDAs & Security</h3>
+            <p>Happy to sign NDAs. We follow best practices for secure development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Project lightbox">
+    <div class="frame">
+      <button class="close" aria-label="Close lightbox">✕</button>
+      <div class="controls">
+        <button class="prev" aria-label="Previous project">◀</button>
+        <button class="next" aria-label="Next project">▶</button>
+      </div>
+      <img src="" alt="" id="lightboxImage" />
+      <div class="caption">
+        <div id="lightboxTitle"></div>
+        <div id="lightboxMeta"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="container">
+    <div class="footer-decoration"></div>
+    <div class="footer-decoration"></div>
+    <div class="footer-decoration"></div>
+
+    <div class="footer-grid">
+      <div class="footer-section">
+        <div class="brand" style="margin-bottom: 20px;">
+          <div class="logo" aria-hidden="true"></div>
+          <div class="brand-logo">
+            <img src="./data/images/images-removebg-preview.png"
+                 alt="Apexify Technologies Logo"
+                 width="120"
+                 height="30"
+                 loading="lazy"
+                 decoding="async" />
+          </div>
+        </div>
+        <p style="color: var(--text-1); margin-bottom: 20px; line-height: 1.6;">
+          We build exceptional digital experiences that drive business growth and delight users worldwide.
+        </p>
+        <div class="socials">
+          <a class="chip" href="#" aria-label="Twitter">𝕏</a>
+          <a class="chip" href="#" aria-label="LinkedIn">in</a>
+          <a class="chip" href="#" aria-label="GitHub">GH</a>
+          <a class="chip" href="#" aria-label="Email">✉️</a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Services</h3>
+        <ul class="footer-links">
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Mobile Apps</a></li>
+          <li><a href="#services">AI Solutions</a></li>
+          <li><a href="#services">Cloud Services</a></li>
+          <li><a href="#services">UI/UX Design</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Company</h3>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#process">Our Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <div class="footer-newsletter">
+          <h3>Stay Updated</h3>
+          <p>Get the latest insights on technology trends and our work.</p>
+          <div class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Enter your email">
+            <button class="newsletter-btn">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-content container">
+        <div class="footer-copyright">
+          © <span id="year"></span> Apexify Technologies. All rights reserved.
+        </div>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Button -->
+  <div class="fab-container">
+    <button class="fab-main" id="fabMain" aria-label="Quick actions">
+      <span class="fab-icon">+</span>
+    </button>
+    <div class="fab-menu">
+      <a href="#contact" class="fab-item" data-tooltip="Contact Us">
+        <span>💬</span>
+      </a>
+      <a href="#portfolio" class="fab-item" data-tooltip="Our Work">
+        <span>🚀</span>
+      </a>
+      <a href="#services" class="fab-item" data-tooltip="Services">
+        <span>⚡</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress">
+    <div class="scroll-progress-bar"></div>
+  </div>
+</body>
+
+</html>
